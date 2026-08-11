@@ -1,0 +1,25 @@
+# To create the appropriate environment to use these postprocessing scripts, 
+# launch from the terminal positioned where this file is located:
+#
+#     $ conda env create -f environment.yml
+#                                                                                                                                                                 
+# To activate this environment, use                                                                                                                            
+#                                                                                                                                                                 
+#     $ conda activate DAKOTA_PPA-env                                                                                                                             
+#                                                                                                                                                                 
+# To deactivate an active environment, use                                                                                                                        
+#                                                                                                                                                                 
+#     $ conda deactivate  
+
+name: DAKOTA_PPA-env
+
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.9
+  - pandas
+  - numpy
+  - scipy
+  - matplotlib
